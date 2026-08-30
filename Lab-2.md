@@ -22,6 +22,10 @@ your Hyp1 config should look like that :
 
 your hyp 2 config should look like that : 
 
+<img width="1687" height="535" alt="image" src="https://github.com/user-attachments/assets/7cd8375b-e4a9-4ab1-b609-5e06beebeb0b" />
+
+WARNING : for both ens21 interfaces, MTU needs to be edited from 1500 (default) to 9000
+
 
 
 
