@@ -11,6 +11,27 @@ Then create a "Directory" type storage on both hypervisors in disks > directory.
 
 2.Windows Installation
 
+Download both iso from the following urls : 
+
+windows server 2025 eval : https://go.microsoft.com/fwlink/?linkid=2273506
+
+Driver iso : https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/stable-virtio/virtio-win.iso
+
+<img width="1682" height="672" alt="image" src="https://github.com/user-attachments/assets/b79b9aed-711f-4b8b-8b8b-3e29cdd968bb" />
+
+<img width="1030" height="402" alt="image" src="https://github.com/user-attachments/assets/655cf5c8-978b-405d-aaca-86cb3d22307c" />
+
+Deploy 2 VM's : One as a Server (will be the DC) , one as a client
+
+<img width="892" height="670" alt="image" src="https://github.com/user-attachments/assets/b5ee4a9c-ecaf-4a1f-9dfb-3e0bca792729" />
+
+<img width="886" height="665" alt="image" src="https://github.com/user-attachments/assets/f84a8ba6-3748-458c-bb4c-70ac23edd582" />
+
+<img width="896" height="675" alt="image" src="https://github.com/user-attachments/assets/6305970d-e680-4895-95af-2f9f119249e2" />
+
+
+
+
 3.Domain configuration
 
 4.Managing AD with ADUC Console
