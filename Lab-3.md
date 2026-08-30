@@ -47,7 +47,21 @@ Windows Updates (critical)
 
 Restart global
 
+Promoted the server to DC : name of the forest stroll.lab, fixed ipv4 : 10.18.0.5/24 
+
+
 
 4.Managing AD with ADUC Console
+
+<img width="1016" height="537" alt="image" src="https://github.com/user-attachments/assets/bc9356e5-5efd-4978-84b7-27b4bfed24ef" />
+
+In the users and computers console, create 3 new OU's that will serve as our organizational structure
+
+Then create a user in your name, a students group, then put yourself in the students group
+
+<img width="1212" height="842" alt="image" src="https://github.com/user-attachments/assets/202467ee-cfda-438f-aa13-205f38b08aad" />
+
+<img width="1260" height="837" alt="image" src="https://github.com/user-attachments/assets/29ffe303-ae91-456f-8996-885582c4fce0" />
+
 
 5.Questions
