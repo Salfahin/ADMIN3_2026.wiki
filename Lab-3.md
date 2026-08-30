@@ -64,4 +64,10 @@ Then create a user in your name, a students group, then put yourself in the stud
 <img width="1260" height="837" alt="image" src="https://github.com/user-attachments/assets/29ffe303-ae91-456f-8996-885582c4fce0" />
 
 
+NTP GPO - Changed default ntp server by the belgian one : be.pool.ntp.org
+<img width="662" height="612" alt="image" src="https://github.com/user-attachments/assets/1569ec2e-4e53-469e-a2f0-18810c240e4a" />
+
+
+
+
 5.Questions
