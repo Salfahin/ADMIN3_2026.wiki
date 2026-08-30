@@ -17,3 +17,7 @@ Enter your timezone and management credentials (email + pwd).
 For the basic network informations , make sure the interface is the one of StuMgm bridge as shown in the "Hardware" tab of your main hypervisor.
 <img width="1062" height="605" alt="image" src="https://github.com/user-attachments/assets/def0216c-e5f1-49c5-8fd0-51079ce2d92c" />
 
+The FQDN (Hostname) should be hypsGID.lab.ephec-ti.be
+Make sure the Ip, gateway and DNS are configured corectly (Hypervisor1 Ip is 172.31.80.GID, in screenshot it is hypervisor2 configuration)
+<img width="965" height="485" alt="image" src="https://github.com/user-attachments/assets/5469de0e-e0ac-4bd7-9e8b-5c49dd373c77" />
+
