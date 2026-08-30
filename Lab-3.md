@@ -32,7 +32,8 @@ Deploy 2 VM's : One as a Server (will be the DC) , one as a client
 <img width="896" height="675" alt="image" src="https://github.com/user-attachments/assets/6305970d-e680-4895-95af-2f9f119249e2" />
 
 
-
+During the install of windows, i had to get drivers from the folder mounted with the VM.
+I had to do it a second time to get drivers for the ethernet card so i could use windows update
 
 3.Domain configuration
 
