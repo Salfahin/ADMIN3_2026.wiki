@@ -37,6 +37,13 @@ I had to do it a second time to get drivers for the ethernet card so i could use
 
 3.Domain configuration
 
+Configuring the name of the server (WINLAB-DC01)
+COnfiguring the timezone ( Brussels )
+Configuring roles and features : Active Directory Domain Service, DNS, DHCP, File Sharing
+Windows Update
+Restart global
+
+
 4.Managing AD with ADUC Console
 
 5.Questions
