@@ -22,3 +22,9 @@ Make sure the Ip, gateway and DNS are configured correctly (Hypervisor1 Ip is 17
 <img width="965" height="485" alt="image" src="https://github.com/user-attachments/assets/5469de0e-e0ac-4bd7-9e8b-5c49dd373c77" />
 
 Ignore the low space warning and proceed to the install
+
+Once the install is done, the hypervisor will restart and you will be able to access it via the ip adress on a web browser (ex : 172.31.80.GID:8006)
+You'll get to the loggin page of your newly installed proxmox. enter your credentials as follow : 
+<img width="656" height="342" alt="image" src="https://github.com/user-attachments/assets/b3cc9909-31a3-4a8a-aca5-66ad2adbd89f" />
+
+
