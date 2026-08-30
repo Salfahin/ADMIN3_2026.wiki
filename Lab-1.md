@@ -34,3 +34,24 @@ You'll get to the loggin page of your newly installed proxmox. enter your creden
 Go to the network tab of your hypervisor and create a new Linux Bridge called vmnets. Make sure it is VLAN aware and linked to the interface of StuVmNet. No ip is needed at this point.
 
 <img width="805" height="432" alt="image" src="https://github.com/user-attachments/assets/3898f5cf-6873-4a9c-9b08-d7f068f0c9ea" />
+
+Then, in the disk tab, go to ZFS and create a new one 
+<img width="1156" height="697" alt="image" src="https://github.com/user-attachments/assets/625e747f-f330-456a-a7bf-3189088b0309" />
+
+Use the configuration shown in the following screenshot 
+<img width="992" height="542" alt="image" src="https://github.com/user-attachments/assets/010d1435-027f-41c1-a3e1-b51b88b395e9" />
+
+Then go to local storage under your hypervisor, ISO Images, ADD FROM URL, and enter the following link 
+https://cdimage.debian.org/debian-cd/current/amd64/iso-cd/debian-13.6.0-amd64-netinst.iso
+Name the image : debian-13.6.0-amd64-netinst.iso
+<img width="1832" height="802" alt="image" src="https://github.com/user-attachments/assets/42940895-6fef-4264-8970-f34265b1cc75" />
+
+You are now set to deploy VM's inside your hypervisor.
+
+3. Validation 
+
+
+
+
+
+
