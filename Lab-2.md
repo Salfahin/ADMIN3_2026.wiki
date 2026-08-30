@@ -14,8 +14,15 @@ WARNING : The second VM (debian2) has reduced storage (6gb instead of 8gb) due t
 <img width="955" height="182" alt="image" src="https://github.com/user-attachments/assets/ceb88547-e573-42f1-ba28-f22ef67a6c7b" />
 <img width="745" height="125" alt="image" src="https://github.com/user-attachments/assets/c2130905-1698-413d-8d71-939b2534f156" />
 
-
 This will serve as reference for interfaces
+
+Then you need to setup 3 new bridges on both your hypervisors:
+your Hyp1 config should look like that : 
+<img width="1827" height="507" alt="image" src="https://github.com/user-attachments/assets/ab5e0172-39b3-46c3-b275-94a4a229e5fc" />
+
+your hyp 2 config should look like that : 
+
+
 
 
 
