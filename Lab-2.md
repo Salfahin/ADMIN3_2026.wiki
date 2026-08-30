@@ -1,6 +1,26 @@
 1.Prerequisite
 
+Setup a second hypervisor by following the lab1 page
+Setup a second VM followingg the lab1 page
+
+WARNING : The second VM (debian2) has reduced storage (6gb instead of 8gb) due to a lack of storage on the ZFS
+
 2.Network preparation
+2.1 HYP1801
+<img width="957" height="212" alt="image" src="https://github.com/user-attachments/assets/9f8855aa-de6c-419b-aeef-15f7abaafbbf" />
+<img width="766" height="131" alt="image" src="https://github.com/user-attachments/assets/a82144bb-bd1e-4b94-b33d-c1f8d2cdec15" />
+
+2.2 HYP1802
+<img width="955" height="182" alt="image" src="https://github.com/user-attachments/assets/ceb88547-e573-42f1-ba28-f22ef67a6c7b" />
+<img width="745" height="125" alt="image" src="https://github.com/user-attachments/assets/c2130905-1698-413d-8d71-939b2534f156" />
+
+
+This will serve as reference for interfaces
+
+
+
+
+
 
 3.Creation of the cluster
 
