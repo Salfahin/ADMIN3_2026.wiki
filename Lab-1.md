@@ -1,8 +1,41 @@
 Lab 1
 
-The wiki page of lab1 will contain the configuration of hyp1802 and the "debian2" vm since the documentation was not made during the first lab
+The wiki page of lab1 will contain the configuration of hyp1802 and the "debian2" vm since the documentation was not made during the first lab.
 
-1. Promox install on hyp1802
+1.Firewall Install and Setup
+
+The following part will contain no screenshot since it was made before this part of the wiki.
+
+Turn the firewall VM ON and skip trough every step of the pfsense install. The WAN interface should be the interfacde stuWan.
+pfsense will ask you to buy a license or to install CE version. Proceed with the installation of the CE version.
+
+I Had many troubles with this step sinc everytime i tried to install it, it would crash and the boot system of the vm would boot on an empty partition.
+To fix the issue, i had to manually boot on the install device by changing the boot disk, then i installed the "previous stable version" instead of the new one when asked.
+It solved the issue for me.
+
+Once you arrive on the interface of the CE version, link the interfaces as follow : 
+WAN : stuwan -> vtnet0
+LAN : stuMgm -> vtnet1
+OPT1 : stuVmNet -> vtnet2 (for now it's just vtnet2)
+
+Then, still in the CLI, assign ip addresses to every interfaces. You need to always disable DHCP, never put an IPV6.
+
+When configuring WAN, you'll be asked to assign an Ip as gateway
+When configuring LAN, just press enter when asked
+
+<img width="836" height="385" alt="image" src="https://github.com/user-attachments/assets/1db79684-d323-459c-a9ee-8bf1e58cc17b" />
+<img width="872" height="442" alt="image" src="https://github.com/user-attachments/assets/21b39ea9-9565-4ddc-bb86-50b1382cf782" />
+
+(Those screenshots are coming straight from the labs manual since i didn't have my own screens)
+
+Once all your interfaces have the right IP's assigned, you should be able to access the GUI frrom a web browser using the ip you've given to your LAN interface.
+go to interfaces and rename your vtnet1 and vtnet2 interfaces as MGM and LAN for more clarity
+ 
+<img width="1337" height="222" alt="image" src="https://github.com/user-attachments/assets/890fb80a-dd11-474a-a698-70928c29204b" />
+
+
+
+2. Promox install on hyp1802
 
 <img width="991" height="746" alt="image" src="https://github.com/user-attachments/assets/fbe2a12e-4d1d-40f0-ac51-faf0521986f1" />
 
@@ -27,7 +60,7 @@ Once the install is done, the hypervisor will restart and you will be able to ac
 You'll get to the loggin page of your newly installed proxmox. enter your credentials as follow : 
 <img width="656" height="342" alt="image" src="https://github.com/user-attachments/assets/b3cc9909-31a3-4a8a-aca5-66ad2adbd89f" />
 
-2. Setup of the Hypervisor
+3. Setup of the Hypervisor
 
 <img width="1327" height="582" alt="image" src="https://github.com/user-attachments/assets/4b26fc14-0527-4b8f-a226-f2f94977539c" />
 
@@ -48,7 +81,7 @@ Name the image : debian-13.6.0-amd64-netinst.iso
 
 You are now set to deploy VM's inside your hypervisor.
 
-3. Validation 
+4. Validation 
 
 In your network tab, create a vlan as shown : 
 
