@@ -28,12 +28,14 @@ WARNING : for both ens21 interfaces, MTU needs to be edited from 1500 (default) 
 
 
 
-
-
-
-
-
 3.Creation of the cluster
+
+From Datacenter > Cluster, create a new cluster
+<img width="1247" height="417" alt="image" src="https://github.com/user-attachments/assets/3c641d43-ba71-4283-bbc3-cd423bec6c6f" />
+
+<img width="1897" height="722" alt="image" src="https://github.com/user-attachments/assets/f735e098-bdfa-4cc6-a435-ab4fa98b08a0" />
+
+Use copied information from the "Join Cluster" on Hyp1 to join the cluster on Hyp2. You will need Hyp1 root password
 
 4.Configuring the SAN
 
