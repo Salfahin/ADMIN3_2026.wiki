@@ -50,8 +50,27 @@ You are now set to deploy VM's inside your hypervisor.
 
 3. Validation 
 
+In your network tab, create a vlan as shown : 
+
+<img width="1762" height="846" alt="image" src="https://github.com/user-attachments/assets/ae9be960-8f51-435b-b060-24b4409d4d8d" />
+
+Then try to ping it from the shell console of your hypervisor you should have a successfull ping
 
 
+<img width="747" height="329" alt="image" src="https://github.com/user-attachments/assets/627242dd-97e2-49b0-b02f-2021890ecc73" />
 
+Then deploy a VM with the follwoing parameters :
+
+<img width="887" height="325" alt="image" src="https://github.com/user-attachments/assets/3d942e89-c70b-4dcc-8dad-aff9fa15b74e" />
+
+<img width="890" height="392" alt="image" src="https://github.com/user-attachments/assets/78e899cb-3110-4087-ae2f-079789c07e2f" />
+
+<img width="892" height="202" alt="image" src="https://github.com/user-attachments/assets/b4038b1a-7dfa-49ef-b03b-2e38c327d295" />
+
+<img width="672" height="161" alt="image" src="https://github.com/user-attachments/assets/604ca419-6d92-4d67-a757-ac51838ed67f" />
+
+<img width="892" height="272" alt="image" src="https://github.com/user-attachments/assets/7585e43f-6a0d-4b6a-a1d8-30c648816c5e" />
+
+<img width="887" height="616" alt="image" src="https://github.com/user-attachments/assets/f3bb320a-2376-4da1-b494-8ff6bb3fd179" />
 
 
