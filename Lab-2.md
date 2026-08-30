@@ -60,5 +60,11 @@ The iscsi created just before serves as base storage, volume is set by the group
 
 5.Validation
 
+To be able to validate that your VM's can migrate correctly, you need to have them ON, then click on migrate and select the LVm storage.
+After migration, check that your vm's can still pingg each others
+
+<img width="762" height="345" alt="image" src="https://github.com/user-attachments/assets/ab6bd9ec-56c4-483d-b97b-cd1eeed923a6" />
+
+Afin de pouvoir migrer la VM correctement il faut avoir terminer l'installation de l'os debian et supprimer le disque local 
 
 
