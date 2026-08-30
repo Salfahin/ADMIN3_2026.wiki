@@ -63,6 +63,12 @@ Then create a user in your name, a students group, then put yourself in the stud
 
 <img width="1260" height="837" alt="image" src="https://github.com/user-attachments/assets/29ffe303-ae91-456f-8996-885582c4fce0" />
 
+Connecting user QH to AD account on client machine
+<img width="447" height="136" alt="image" src="https://github.com/user-attachments/assets/e4041536-8560-48c8-b3a7-1c772f760791" />
+<img width="625" height="306" alt="image" src="https://github.com/user-attachments/assets/199f1b0d-4652-44b4-b31b-05781733e435" />
+<img width="782" height="557" alt="image" src="https://github.com/user-attachments/assets/d871e18f-920a-499f-9973-a1f5ba2f0c4b" />
+
+
 
 NTP GPO - Changed default ntp server by the belgian one : be.pool.ntp.org
 <img width="662" height="612" alt="image" src="https://github.com/user-attachments/assets/1569ec2e-4e53-469e-a2f0-18810c240e4a" />
