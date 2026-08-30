@@ -28,12 +28,32 @@ When configuring LAN, just press enter when asked
 
 (Those screenshots are coming straight from the labs manual since i didn't have my own screens)
 
-Once all your interfaces have the right IP's assigned, you should be able to access the GUI frrom a web browser using the ip you've given to your LAN interface.
+Once all your interfaces have the right IP's assigned, you should be able to access the GUI frrom a web browser using the ip you've given to your LAN interface. From now on, the screenshots will be my own.
 go to interfaces and rename your vtnet1 and vtnet2 interfaces as MGM and LAN for more clarity
  
 <img width="1337" height="222" alt="image" src="https://github.com/user-attachments/assets/890fb80a-dd11-474a-a698-70928c29204b" />
 
+Then create a new vlan in the vlan tab as follows : 
+<img width="1082" height="625" alt="image" src="https://github.com/user-attachments/assets/d244a4bd-3957-4184-ae02-0abef6f87750" />
 
+In the "Interface assignements", Create the OPT2 interface and link it to the vlan you just created
+
+<img width="1292" height="327" alt="image" src="https://github.com/user-attachments/assets/9424b4a3-5fe0-4587-8f33-302782f34b28" />
+
+Click on it and configure it as shown : 
+
+<img width="1497" height="1015" alt="image" src="https://github.com/user-attachments/assets/24b2769b-14e3-433d-9768-0e0d40bdf6b9" />
+
+In firewall > Rules, create a rule for the OPT2 Interface that allows "pass" on "any" protocol from "any" source to "any" destination 
+<img width="1487" height="852" alt="image" src="https://github.com/user-attachments/assets/856b6d62-0550-4b50-bf80-4bcff4075aed" />
+<img width="1501" height="412" alt="image" src="https://github.com/user-attachments/assets/c6bfc3ab-6e17-48a4-b6ec-a6583e3fb674" />
+
+Then, in DHCP > DHCP Server, configure your pool as follows : 
+<img width="1562" height="1041" alt="image" src="https://github.com/user-attachments/assets/a84dd872-0518-4356-82ad-c41597a4d232" />
+
+If Kea DHCP is not your DEFAULT, follow the link on the page and update the defaul to KEA DHCP
+
+The initial configuration of your pfsens firewall is now ready
 
 2. Promox install on hyp1802
 
