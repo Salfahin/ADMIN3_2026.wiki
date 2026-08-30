@@ -13,9 +13,11 @@ Then create a "Directory" type storage on both hypervisors in disks > directory.
 
 Download both iso from the following urls : 
 
-windows server 2025 eval : https://go.microsoft.com/fwlink/?linkid=2273506
+UPDATE windows server 2025 eval (mauvaise version sur le screenshot) : https://go.microsoft.com/fwlink/?linkid=2345730&clcid=0x40c&culture=fr-fr&country=fr
 
 Driver iso : https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/stable-virtio/virtio-win.iso
+
+<img width="747" height="361" alt="image" src="https://github.com/user-attachments/assets/a9ad02c0-15d0-40d9-93d5-bd3d021086b4" />
 
 <img width="1682" height="672" alt="image" src="https://github.com/user-attachments/assets/b79b9aed-711f-4b8b-8b8b-3e29cdd968bb" />
 
