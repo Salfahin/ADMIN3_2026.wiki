@@ -27,4 +27,10 @@ Once the install is done, the hypervisor will restart and you will be able to ac
 You'll get to the loggin page of your newly installed proxmox. enter your credentials as follow : 
 <img width="656" height="342" alt="image" src="https://github.com/user-attachments/assets/b3cc9909-31a3-4a8a-aca5-66ad2adbd89f" />
 
+2. Setup of the Hypervisor
 
+<img width="1327" height="582" alt="image" src="https://github.com/user-attachments/assets/4b26fc14-0527-4b8f-a226-f2f94977539c" />
+
+Go to the network tab of your hypervisor and create a new Linux Bridge called vmnets. Make sure it is VLAN aware and linked to the interface of StuVmNet. No ip is needed at this point.
+
+<img width="805" height="432" alt="image" src="https://github.com/user-attachments/assets/3898f5cf-6873-4a9c-9b08-d7f068f0c9ea" />
