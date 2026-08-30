@@ -36,8 +36,29 @@ From Datacenter > Cluster, create a new cluster
 <img width="1897" height="722" alt="image" src="https://github.com/user-attachments/assets/f735e098-bdfa-4cc6-a435-ab4fa98b08a0" />
 
 Use copied information from the "Join Cluster" on Hyp1 to join the cluster on Hyp2. You will need Hyp1 root password
+When Hypervisor1802 was added to the cluster, I had a bug where everything went offline and had to force a complete shutdown of the hypervisor. When restarting, every service when back up normally and the synchronisation was complete. It seemed to be a problem with the pve cluster service.
+
+<img width="1497" height="380" alt="image" src="https://github.com/user-attachments/assets/8186454e-82e7-4a1d-9fec-29daf068cff9" />
+
+In the datacenter options, specify that the migration bridge must be use for migrations : 
+
+<img width="957" height="551" alt="image" src="https://github.com/user-attachments/assets/95b8cae4-aff4-47c5-88ff-805e606c4865" />
+
 
 4.Configuring the SAN
 
+Create a new ISCSI :
+<img width="966" height="422" alt="image" src="https://github.com/user-attachments/assets/33fb9272-0f92-46ae-805d-d3381f9c6b5a" />
+
+Portal must be the 10.250.0.2+hypID (group 18 is on hyp04) so it's 204. the target must be the one of your group so target 18. Node is set to ALL ( no restrictions)
+
+In the same tab, create a new LVM as follows : 
+
+<img width="820" height="490" alt="image" src="https://github.com/user-attachments/assets/dd800c3e-ebc0-4e0b-b489-8c4bdb3ccea9" />
+
+The iscsi created just before serves as base storage, volume is set by the group ID, the shared option is checked and node is set to all (no restrictions)
+
 5.Validation
+
+
 
