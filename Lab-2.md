@@ -1,11 +1,11 @@
-1.Prerequisite
+## 1.Prerequisite
 
 Setup a second hypervisor by following the lab1 page
 Setup a second VM followingg the lab1 page
 
 WARNING : The second VM (debian2) has reduced storage (6gb instead of 8gb) due to a lack of storage on the ZFS
 
-2.Network preparation
+## 2.Network preparation
 2.1 HYP1801
 <img width="957" height="212" alt="image" src="https://github.com/user-attachments/assets/9f8855aa-de6c-419b-aeef-15f7abaafbbf" />
 <img width="766" height="131" alt="image" src="https://github.com/user-attachments/assets/a82144bb-bd1e-4b94-b33d-c1f8d2cdec15" />
@@ -28,7 +28,7 @@ WARNING : for both ens21 interfaces, MTU needs to be edited from 1500 (default) 
 
 
 
-3.Creation of the cluster
+## 3.Creation of the cluster
 
 From Datacenter > Cluster, create a new cluster
 <img width="1247" height="417" alt="image" src="https://github.com/user-attachments/assets/3c641d43-ba71-4283-bbc3-cd423bec6c6f" />
@@ -45,7 +45,7 @@ In the datacenter options, specify that the migration bridge must be use for mig
 <img width="957" height="551" alt="image" src="https://github.com/user-attachments/assets/95b8cae4-aff4-47c5-88ff-805e606c4865" />
 
 
-4.Configuring the SAN
+## 4.Configuring the SAN
 
 Create a new ISCSI :
 <img width="966" height="422" alt="image" src="https://github.com/user-attachments/assets/33fb9272-0f92-46ae-805d-d3381f9c6b5a" />
@@ -58,7 +58,7 @@ In the same tab, create a new LVM as follows :
 
 The iscsi created just before serves as base storage, volume is set by the group ID, the shared option is checked and node is set to all (no restrictions)
 
-5.Validation
+## 5.Validation
 
 To be able to validate that your VM's can migrate correctly, you need to have them ON, then click on migrate and select the LVm storage.
 After migration, check that your vm's can still pingg each others
