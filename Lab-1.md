@@ -1,8 +1,6 @@
-Lab 1
-
 The wiki page of lab1 will contain the configuration of hyp1802 and the "debian2" vm since the documentation was not made during the first lab.
 
-1.Firewall Install and Setup
+## 1.Firewall Install and Setup
 
 The following part will contain no screenshot since it was made before this part of the wiki.
 
@@ -55,7 +53,7 @@ If Kea DHCP is not your DEFAULT, follow the link on the page and update the defa
 
 The initial configuration of your pfsens firewall is now ready
 
-2. Promox install on hyp1802
+## 2. Promox install on hyp1802
 
 <img width="991" height="746" alt="image" src="https://github.com/user-attachments/assets/fbe2a12e-4d1d-40f0-ac51-faf0521986f1" />
 
@@ -80,7 +78,7 @@ Once the install is done, the hypervisor will restart and you will be able to ac
 You'll get to the loggin page of your newly installed proxmox. enter your credentials as follow : 
 <img width="656" height="342" alt="image" src="https://github.com/user-attachments/assets/b3cc9909-31a3-4a8a-aca5-66ad2adbd89f" />
 
-3. Setup of the Hypervisor
+## 3. Setup of the Hypervisor
 
 <img width="1327" height="582" alt="image" src="https://github.com/user-attachments/assets/4b26fc14-0527-4b8f-a226-f2f94977539c" />
 
@@ -101,7 +99,7 @@ Name the image : debian-13.6.0-amd64-netinst.iso
 
 You are now set to deploy VM's inside your hypervisor.
 
-4. Validation 
+## 4. Validation 
 
 In your network tab, create a vlan as shown : 
 
