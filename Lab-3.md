@@ -86,16 +86,21 @@ RDP GPO - Students added
 ## 5.Questions (AI generated)
 
 1. What does "FSMO" stand for, and what is the concept?
+
 FSMO stands for Flexible Single Master Operations. Active Directory is normally a multi-master system (any domain controller can accept and replicate changes), but a few specific operations cannot safely be handled by multiple DCs at once because it could cause conflicts. For those operations, one DC is designated as the sole authority. There are 5 FSMO roles: two are forest-wide (Schema Master, Domain Naming Master) and three are per-domain (RID Master, PDC Emulator, Infrastructure Master). Each role handles a specific type of operation that must remain consistent across the whole forest or domain.
 
 2. What is a GPO, and what is it for?
+
 A GPO (Group Policy Object) is a collection of configuration settings that Active Directory applies to a defined set of users and/or computers (linked to a domain, site, or Organizational Unit). It's used to centrally manage and enforce configuration across the domain — security settings, password policies, software deployment, scripts, registry settings, permissions, etc. — without having to configure every machine or account manually.
 
 3. Security Group vs. Distribution Group, and Security Group scopes
+
 A Security Group can be used both to assign permissions/rights on resources (files, printers, RDP access, etc.) and as an email distribution list. A Distribution Group can only be used for email distribution — it has no SID, so it cannot be used in access control lists or permissions.
 
 The three possible scopes for a Security Group are:
 
 Domain Local — can contain members from any domain in the forest (or trusted domains/forests), but can only be granted permissions on resources located in the same domain where the group exists. Best used to grant access to local resources.
+
 Global — can only contain members from its own domain, but can be granted permissions on resources in any domain of the forest. Best used to organize users who share a similar function within one domain.
+
 Universal — can contain members from any domain in the forest, and can be granted permissions on resources anywhere in the forest. Most flexible, but membership is stored in the Global Catalog, so it's typically used in larger, multi-domain environments for broader access grouping.
