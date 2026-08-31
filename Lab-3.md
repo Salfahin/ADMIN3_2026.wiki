@@ -1,4 +1,4 @@
-1.Prerequisite
+## 1.Prerequisite
 
 Delete the ZFS storage by deleting first in datacenter > Storage, then on both hypervisors in disks > ZFS. Check that it disapeared on both Hypervisor level and datacenter level.
 
@@ -9,7 +9,7 @@ Then create a "Directory" type storage on both hypervisors in disks > directory.
 <img width="2432" height="662" alt="image" src="https://github.com/user-attachments/assets/0efbbf16-1cf8-4939-bf75-8099bf6e6cf8" />
 
 
-2.Windows Installation
+## 2.Windows Installation
 
 Download both iso from the following urls : 
 
@@ -35,7 +35,7 @@ Deploy 2 VM's : One as a Server (will be the DC) , one as a client
 During the install of windows, i had to get drivers from the folder mounted with the VM.
 I had to do it a second time to get drivers for the ethernet card so i could use windows update
 
-3.Domain configuration
+## 3.Domain configuration
 
 Configuring the name of the server (WINLAB-DC01)
 
@@ -51,7 +51,7 @@ Promoted the server to DC : name of the forest stroll.lab, fixed ipv4 : 10.18.0.
 
 
 
-4.Managing AD with ADUC Console
+## 4.Managing AD with ADUC Console
 
 <img width="1016" height="537" alt="image" src="https://github.com/user-attachments/assets/bc9356e5-5efd-4978-84b7-27b4bfed24ef" />
 
@@ -83,7 +83,7 @@ RDP GPO - Students added
 
 
 
-5.Questions
+## 5.Questions (AI generated)
 
 1. What does "FSMO" stand for, and what is the concept?
 FSMO stands for Flexible Single Master Operations. Active Directory is normally a multi-master system (any domain controller can accept and replicate changes), but a few specific operations cannot safely be handled by multiple DCs at once because it could cause conflicts. For those operations, one DC is designated as the sole authority. There are 5 FSMO roles: two are forest-wide (Schema Master, Domain Naming Master) and three are per-domain (RID Master, PDC Emulator, Infrastructure Master). Each role handles a specific type of operation that must remain consistent across the whole forest or domain.
